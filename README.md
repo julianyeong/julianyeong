@@ -2,7 +2,7 @@
 안정적인 인프라를 설계·운영하는 클라우드 엔지니어를 지향합니다.
 
 ## Tech Stack
-
+Cloud & OS |
 ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-FF9900?style=flat-square&logo=aws&logoColor=white) ![NCP](https://img.shields.io/badge/NCP-03C75A?style=flat-square&logo=naver&logoColor=white) ![Azure](https://custom-icon-badges.demolab.com/badge/Azure-0078D4?style=flat-square&logo=msazure&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 <br>
